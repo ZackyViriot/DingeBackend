@@ -3,4 +3,23 @@
 GET {{DingeBackend_HostAddress}}/weatherforecast/
 Accept: application/json
 
-###
+### Create User
+POST {{DingeBackend_HostAddress}}/api/users
+Content-Type: application/json
+
+{
+  "name": "Zack",
+  "email": "zack@example.com",
+  "skillLevel": "Advanced",
+  "location": "New York",
+  "bio": "Pickleball enthusiast",
+  "playStyles": ["Doubles", "Mixed"]
+}
+
+### Get User (Replace {id} with actual ID from Create response)
+GET {{DingeBackend_HostAddress}}/api/users/{id}
+Accept: application/json
+
+### Get All Users
+GET {{DingeBackend_HostAddress}}/api/users
+Accept: application/json

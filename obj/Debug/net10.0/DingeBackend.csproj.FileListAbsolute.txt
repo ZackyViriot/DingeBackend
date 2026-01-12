@@ -53,3 +53,8 @@
 /Users/zackyviriot/DingeBackend/obj/Debug/net10.0/DingeBackend.pdb
 /Users/zackyviriot/DingeBackend/obj/Debug/net10.0/DingeBackend.genruntimeconfig.cache
 /Users/zackyviriot/DingeBackend/obj/Debug/net10.0/ref/DingeBackend.dll
+/Users/zackyviriot/DingeBackend/obj/Debug/net10.0/DingeBackend.sourcelink.json
+/Users/zackyviriot/DingeBackend/bin/Debug/net10.0/firebase-credentials.json
+/Users/zackyviriot/DingeBackend/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/zackyviriot/DingeBackend/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/zackyviriot/DingeBackend/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll

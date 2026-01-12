@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DingeBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ac72dba7409ba97c4e0acc35487e875f96eaaa7")]
 [assembly: System.Reflection.AssemblyProductAttribute("DingeBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DingeBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
